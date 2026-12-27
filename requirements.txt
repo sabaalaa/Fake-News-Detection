@@ -1,0 +1,7 @@
+# Core experimental dependencies. Original package versions were not recorded.
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+joblib
